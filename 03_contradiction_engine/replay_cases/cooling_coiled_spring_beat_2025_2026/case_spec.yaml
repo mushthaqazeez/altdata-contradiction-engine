@@ -1,0 +1,17 @@
+schema_version: 1.0.0
+slug: cooling_coiled_spring_beat_2025_2026
+title: "BLUESTARCO \u2014 Cooling Pareto-BSR & Q-Commerce Stealth Beat to Binary Cap"
+ticker: BLUESTARCO
+benchmark_index: NIFTY 50
+hs_codes:
+- '741110'
+- '841430'
+eval_dates:
+- '2026-04-14'
+- '2026-05-02'
+- '2026-05-05'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: Summer AC demand acceleration with benign copper/compressor FIFO BOM, Coiled
+  Spring entry, then binary cap.

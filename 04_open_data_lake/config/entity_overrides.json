@@ -1,0 +1,77 @@
+{
+  "BORORENEW": {
+    "bse_scrip_code": "502219",
+    "sector_index": "NIFTY 50",
+    "iec_codes": []
+  },
+  "FINPIPE": {
+    "bse_scrip_code": "500940",
+    "sector_index": "NIFTY 50",
+    "iec_codes": []
+  },
+  "ASTRAL": {
+    "bse_scrip_code": "532830",
+    "sector_index": "NIFTY 50",
+    "iec_codes": []
+  },
+  "SRF": {
+    "bse_scrip_code": "503806",
+    "sector_index": "NIFTY 50",
+    "iec_codes": []
+  },
+  "NAVINFLUOR": {
+    "bse_scrip_code": "532504",
+    "sector_index": "NIFTY 50",
+    "iec_codes": []
+  },
+  "DEEPAKNTR": {
+    "bse_scrip_code": "506401",
+    "sector_index": "NIFTY 50",
+    "iec_codes": []
+  },
+  "JINDALSTEL": {
+    "bse_scrip_code": "532286",
+    "sector_index": "NIFTY METAL",
+    "iec_codes": []
+  },
+  "TATASTEEL": {
+    "bse_scrip_code": "500470",
+    "sector_index": "NIFTY METAL",
+    "iec_codes": []
+  },
+  "JSWSTEEL": {
+    "bse_scrip_code": "500228",
+    "sector_index": "NIFTY METAL",
+    "iec_codes": []
+  },
+  "HINDALCO": {
+    "bse_scrip_code": "500440",
+    "sector_index": "NIFTY METAL",
+    "iec_codes": []
+  },
+  "CEATLTD": {
+    "bse_scrip_code": "500878",
+    "sector_index": "NIFTY AUTO",
+    "iec_codes": []
+  },
+  "BLUESTARCO": {
+    "bse_scrip_code": "500067",
+    "sector_index": "NIFTY CONSUMER DURABLES",
+    "iec_codes": []
+  },
+  "DIXON": {
+    "bse_scrip_code": "540699",
+    "sector_index": "NIFTY CONSUMER DURABLES",
+    "iec_codes": []
+  },
+  "RELIANCE": {
+    "bse_scrip_code": "500325",
+    "sector_index": "NIFTY 50",
+    "iec_codes": []
+  },
+  "TRENT": {
+    "bse_scrip_code": "500251",
+    "sector_index": "NIFTY 50",
+    "iec_codes": []
+  }
+}

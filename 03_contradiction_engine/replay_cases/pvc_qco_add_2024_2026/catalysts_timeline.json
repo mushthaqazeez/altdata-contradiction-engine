@@ -1,0 +1,72 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2024-10-01",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-PVC-QCO-2024",
+      "ticker": "FINPIPE",
+      "exchange": "NSE",
+      "isin": "INE183A01024",
+      "catalyst_type": "REGULATORY_QCO_ADD",
+      "forcing_date": "2024-12-24",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "BIS PVC Resin QCO Deadline",
+      "source_dataset_id": "bis_qco_registry",
+      "source_url": "https://www.bis.gov.in/pvc-qco",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "REGULATORY_QCO_ADD",
+        "authority": "BIS",
+        "measure_type": "QCO",
+        "hs_codes": [
+          "39041020"
+        ],
+        "enforcement_date": "2024-12-24",
+        "regulatory_stage": "QCO_NOTIFIED",
+        "measure_status": "PENDING",
+        "revenue_exposure_pct": 62.0,
+        "target_countries": [
+          "CHINA PR",
+          "ASEAN"
+        ],
+        "company_role": "DOMESTIC_PRODUCER"
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-06-24",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-PVC-QCO-2024",
+      "ticker": "FINPIPE",
+      "exchange": "NSE",
+      "isin": "INE183A01024",
+      "catalyst_type": "REGULATORY_QCO_ADD",
+      "forcing_date": "2025-12-24",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "BIS PVC Resin QCO Deferred",
+      "source_dataset_id": "bis_qco_registry",
+      "source_url": "https://www.bis.gov.in/pvc-qco-defer",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "REGULATORY_QCO_ADD",
+        "authority": "BIS",
+        "measure_type": "QCO",
+        "hs_codes": [
+          "39041020"
+        ],
+        "enforcement_date": "2025-12-24",
+        "regulatory_stage": "QCO_DEFERRED",
+        "measure_status": "DEFERRED",
+        "revenue_exposure_pct": 62.0,
+        "target_countries": [
+          "CHINA PR",
+          "ASEAN"
+        ],
+        "company_role": "DOMESTIC_PRODUCER"
+      }
+    }
+  }
+]

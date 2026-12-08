@@ -1,0 +1,74 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-08-03",
+    "expectation": {
+      "schema_version": "1.0.0",
+      "expectation_id": "EXP-FC-1",
+      "catalyst_id": "CAT-LOCKIN-FIRSTCRY-2025",
+      "ticker": "FIRSTCRY",
+      "captured_at_utc": "2025-08-03T12:00:00Z",
+      "assumptions": [
+        {
+          "schema_version": "1.0.0",
+          "claim_id": "CLM-FIRSTCRY-20250803",
+          "metric_name": "realization_lift_pct",
+          "market_expected_value": 12.0,
+          "unit": "pct",
+          "narrative_statement": "Calibrated historical consensus expectation.",
+          "direction_assumed": "BULLISH",
+          "verification_status": "VERIFIED_FILING",
+          "sources": [
+            "https://www.dgtr.gov.in/"
+          ]
+        }
+      ],
+      "positioning": {
+        "schema_version": "1.0.0",
+        "as_of_date": "2025-08-03",
+        "alpha_15d_pct": 1.8,
+        "dar_zscore": 0.8,
+        "already_priced_in": false,
+        "benchmark_index": "NIFTY 50",
+        "single_day_dar_zscore": null
+      },
+      "ready_for_contradiction_test": true
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-08-21",
+    "expectation": {
+      "schema_version": "1.0.0",
+      "expectation_id": "EXP-FC-2",
+      "catalyst_id": "CAT-LOCKIN-FIRSTCRY-2025",
+      "ticker": "FIRSTCRY",
+      "captured_at_utc": "2025-08-21T12:00:00Z",
+      "assumptions": [
+        {
+          "schema_version": "1.0.0",
+          "claim_id": "CLM-FIRSTCRY-20250821",
+          "metric_name": "realization_lift_pct",
+          "market_expected_value": 12.0,
+          "unit": "pct",
+          "narrative_statement": "Calibrated historical consensus expectation.",
+          "direction_assumed": "BEARISH",
+          "verification_status": "VERIFIED_FILING",
+          "sources": [
+            "https://www.dgtr.gov.in/"
+          ]
+        }
+      ],
+      "positioning": {
+        "schema_version": "1.0.0",
+        "as_of_date": "2025-08-21",
+        "alpha_15d_pct": 0.8,
+        "dar_zscore": 2.3,
+        "already_priced_in": false,
+        "benchmark_index": "NIFTY 50",
+        "single_day_dar_zscore": null
+      },
+      "ready_for_contradiction_test": true
+    }
+  }
+]

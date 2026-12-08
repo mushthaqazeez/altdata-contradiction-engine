@@ -1,0 +1,15 @@
+schema_version: 1.0.0
+slug: msci_crowded_frontrun_exit_trap_2025_2026
+title: "BSE \u2014 MSCI Crowded Front-Run Exit Trap & Phantom Anchor Overhang"
+ticker: BSE
+benchmark_index: NIFTY 50
+hs_codes:
+- '000000'
+eval_dates:
+- '2026-02-28'
+- '2026-04-15'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: MSCI India passive inflow front-run exit trap followed by phantom DII anchor
+  overhang snapback.

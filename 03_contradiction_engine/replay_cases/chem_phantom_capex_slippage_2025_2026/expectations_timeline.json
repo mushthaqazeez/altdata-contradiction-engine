@@ -1,0 +1,74 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-11-15",
+    "expectation": {
+      "schema_version": "1.0.0",
+      "expectation_id": "EXP-DEEPAK-1",
+      "catalyst_id": "CAT-DEEPAK-CAPEX-2025",
+      "ticker": "DEEPAKNTR",
+      "captured_at_utc": "2025-11-15T12:00:00Z",
+      "assumptions": [
+        {
+          "schema_version": "1.0.0",
+          "claim_id": "CLM-DEEPAKNTR-20251115",
+          "metric_name": "realization_lift_pct",
+          "market_expected_value": 12.0,
+          "unit": "pct",
+          "narrative_statement": "Calibrated historical consensus expectation.",
+          "direction_assumed": "BULLISH",
+          "verification_status": "VERIFIED_FILING",
+          "sources": [
+            "https://www.dgtr.gov.in/"
+          ]
+        }
+      ],
+      "positioning": {
+        "schema_version": "1.0.0",
+        "as_of_date": "2025-11-15",
+        "alpha_15d_pct": 3.4,
+        "dar_zscore": 0.9,
+        "already_priced_in": false,
+        "benchmark_index": "NIFTY 50",
+        "single_day_dar_zscore": null
+      },
+      "ready_for_contradiction_test": true
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-04-15",
+    "expectation": {
+      "schema_version": "1.0.0",
+      "expectation_id": "EXP-DEEPAK-2",
+      "catalyst_id": "CAT-DEEPAK-CAPEX-2025",
+      "ticker": "DEEPAKNTR",
+      "captured_at_utc": "2026-04-15T12:00:00Z",
+      "assumptions": [
+        {
+          "schema_version": "1.0.0",
+          "claim_id": "CLM-DEEPAKNTR-20260415",
+          "metric_name": "realization_lift_pct",
+          "market_expected_value": 12.0,
+          "unit": "pct",
+          "narrative_statement": "Calibrated historical consensus expectation.",
+          "direction_assumed": "BULLISH",
+          "verification_status": "VERIFIED_FILING",
+          "sources": [
+            "https://www.dgtr.gov.in/"
+          ]
+        }
+      ],
+      "positioning": {
+        "schema_version": "1.0.0",
+        "as_of_date": "2026-04-15",
+        "alpha_15d_pct": 2.8,
+        "dar_zscore": 1.0,
+        "already_priced_in": false,
+        "benchmark_index": "NIFTY 50",
+        "single_day_dar_zscore": null
+      },
+      "ready_for_contradiction_test": true
+    }
+  }
+]

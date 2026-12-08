@@ -1,0 +1,45 @@
+# Python / Virtualenv / Packaging
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & Local Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Atomic Temp Files
+*.tmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Pillar 4 Open Data Lake runtime store (keep .gitkeep)
+04_open_data_lake/store/*
+!04_open_data_lake/store/.gitkeep
+
+# Pillar 4 manual inbox user drops (keep READMEs, .gitkeep, and _TEMPLATE_*.csv)
+04_open_data_lake/inbox/*/*.csv
+!04_open_data_lake/inbox/*/_TEMPLATE_*.csv
+04_open_data_lake/inbox/*/*.json
+04_open_data_lake/inbox/*.csv
+04_open_data_lake/inbox/*.json
+
+# Generated Workspace State artifacts (keep folder .gitkeep files)
+workspace_state/*
+!workspace_state/*/
+workspace_state/*/*
+!workspace_state/**/.gitkeep
+
+# Generated Replay Reports
+03_contradiction_engine/replay_reports/*.md

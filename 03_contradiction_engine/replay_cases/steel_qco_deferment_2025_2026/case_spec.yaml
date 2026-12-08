@@ -1,0 +1,15 @@
+schema_version: 1.0.0
+slug: steel_qco_deferment_2025_2026
+title: Steel QCO 2024 -> S.O. 3300(E) Deferment Shock (2025-2026)
+ticker: JINDALSTEL
+benchmark_index: NIFTY METAL
+hs_codes:
+- '72193390'
+eval_dates:
+- '2026-06-10'
+- '2026-06-24'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: 'Demonstrates bi-temporal flip: ACTIVE prior to June 20, 2026 vs DEFERRED on
+  June 24, 2026.'

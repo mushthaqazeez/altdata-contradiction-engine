@@ -1,0 +1,70 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-05-01",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-CHEM-ADD-2025",
+      "ticker": "CLEAN",
+      "exchange": "NSE",
+      "isin": "INE227W01023",
+      "catalyst_type": "REGULATORY_QCO_ADD",
+      "forcing_date": "2025-05-01",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "Specialty Chemical Initial ADD Imposed",
+      "source_dataset_id": "dgtr_trade_remedies",
+      "source_url": "https://www.dgtr.gov.in/chem-2025",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "REGULATORY_QCO_ADD",
+        "authority": "DGTR",
+        "measure_type": "ANTI_DUMPING",
+        "hs_codes": [
+          "29095090"
+        ],
+        "enforcement_date": "2025-05-01",
+        "regulatory_stage": "CBIC_IMPOSED",
+        "measure_status": "ACTIVE",
+        "revenue_exposure_pct": 42.0,
+        "target_countries": [
+          "CHINA PR"
+        ],
+        "company_role": "DOMESTIC_PRODUCER"
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-02-01",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-CHEM-ANTIABS-2026",
+      "ticker": "CLEAN",
+      "exchange": "NSE",
+      "isin": "INE227W01023",
+      "catalyst_type": "REGULATORY_QCO_ADD",
+      "forcing_date": "2026-02-01",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "DGTR Modified Duty Following Anti-Absorption Review",
+      "source_dataset_id": "dgtr_trade_remedies",
+      "source_url": "https://www.dgtr.gov.in/chem-antiabs-2026",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "REGULATORY_QCO_ADD",
+        "authority": "DGTR",
+        "measure_type": "ANTI_DUMPING",
+        "hs_codes": [
+          "29095090"
+        ],
+        "enforcement_date": "2026-02-01",
+        "regulatory_stage": "CBIC_IMPOSED",
+        "measure_status": "ACTIVE",
+        "revenue_exposure_pct": 42.0,
+        "target_countries": [
+          "CHINA PR"
+        ],
+        "company_role": "DOMESTIC_PRODUCER"
+      }
+    }
+  }
+]

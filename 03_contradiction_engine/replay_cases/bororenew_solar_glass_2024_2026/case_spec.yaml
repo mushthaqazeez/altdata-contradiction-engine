@@ -1,0 +1,17 @@
+schema_version: 1.0.0
+slug: bororenew_solar_glass_2024_2026
+title: Borosil Renewables Solar Glass ADD & Malaysia CVD Cycle (2024-2026)
+ticker: BORORENEW
+benchmark_index: NIFTY 50
+hs_codes:
+- '70071900'
+eval_dates:
+- '2025-01-10'
+- '2025-08-20'
+- '2026-07-20'
+- '2026-08-18'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: Models Dec 2024 China/Vietnam ADD, 2025 Malaysia rerouting, and June 2026 Malaysia
+  CVD.

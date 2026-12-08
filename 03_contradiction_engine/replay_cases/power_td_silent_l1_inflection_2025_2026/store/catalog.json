@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-11-26T12:00:00Z",
+  "datasets": {
+    "nse_bhavcopy_delivery": {
+      "schema_version": "1.0.0",
+      "dataset_id": "nse_bhavcopy_delivery",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "nse_bhavcopy_delivery.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 36,
+      "row_count": 150,
+      "sha256_checksum": "2c6ee5a2c27118da4877d35f8739c9e9e974e9864b5cb9ff70e7746a17bc7378"
+    },
+    "nse_index_eod": {
+      "schema_version": "1.0.0",
+      "dataset_id": "nse_index_eod",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "nse_index_eod.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 36,
+      "row_count": 150,
+      "sha256_checksum": "17dd413e556ccda05db504eded2e467f0f57839d8b5cee89ec9ba42ffe3a545e"
+    },
+    "customs_import_flows": {
+      "schema_version": "1.0.0",
+      "dataset_id": "customs_import_flows",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "customs_import_flows.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 72,
+      "row_count": 0,
+      "sha256_checksum": "15d693c206d009cb804b6acbd462af7a0e2d4468cd5507519b98d96c7de5dd0a"
+    },
+    "cppp_gem_bid_sheets": {
+      "schema_version": "1.0.0",
+      "dataset_id": "cppp_gem_bid_sheets",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "cppp_gem_bid_sheets.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 24,
+      "row_count": 1,
+      "sha256_checksum": "a6cb92dc4e5a7d755317945dbe9cfc5446e2818de90fbc9b63c6cb3df8790e2a"
+    },
+    "counterparty_payment_health": {
+      "schema_version": "1.0.0",
+      "dataset_id": "counterparty_payment_health",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "counterparty_payment_health.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 168,
+      "row_count": 1,
+      "sha256_checksum": "00db982ccd5f4d2f38fc869abfe12a5d59033a7ef04902e61386424006386901"
+    }
+  }
+}

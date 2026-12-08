@@ -1,0 +1,74 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-03-25",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-EARN-BLUESTARCO-Q4FY26",
+      "ticker": "BLUESTARCO",
+      "exchange": "NSE",
+      "isin": "INE472A01039",
+      "catalyst_type": "EARNINGS_PRINT",
+      "forcing_date": "2026-05-06",
+      "date_confidence": "HISTORICAL_ANCHOR",
+      "title": "BLUESTARCO Q4FY26 Results (STEALTH_ACCUMULATION)",
+      "source_dataset_id": "earnings_universe_specs",
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=BLUESTARCO",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "EARNINGS_PRINT",
+        "fiscal_quarter": "Q4FY26",
+        "is_annual_audit": true,
+        "earnings_window": "STEALTH_ACCUMULATION",
+        "base_dol": 2.3,
+        "revenue_weight": 0.85,
+        "base_pi": 1.955,
+        "fifo_lag_days": 45,
+        "tier1_weight": 0.55,
+        "iec_codes": [
+          "0388014511"
+        ],
+        "bom_weights": {
+          "741110": 0.55,
+          "841430": 0.45
+        }
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-04-24",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-EARN-BLUESTARCO-Q4FY26",
+      "ticker": "BLUESTARCO",
+      "exchange": "NSE",
+      "isin": "INE472A01039",
+      "catalyst_type": "EARNINGS_PRINT",
+      "forcing_date": "2026-05-06",
+      "date_confidence": "CONFIRMED_EXCHANGE",
+      "title": "BLUESTARCO Q4FY26 Results (INTIMATION_DRIFT)",
+      "source_dataset_id": "nse_board_meetings",
+      "source_url": "https://www.nseindia.com/api/corporate-board-meetings",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "EARNINGS_PRINT",
+        "fiscal_quarter": "Q4FY26",
+        "is_annual_audit": true,
+        "earnings_window": "INTIMATION_DRIFT",
+        "base_dol": 2.3,
+        "revenue_weight": 0.85,
+        "base_pi": 1.955,
+        "fifo_lag_days": 45,
+        "tier1_weight": 0.55,
+        "iec_codes": [
+          "0388014511"
+        ],
+        "bom_weights": {
+          "741110": 0.55,
+          "841430": 0.45
+        }
+      }
+    }
+  }
+]

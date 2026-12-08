@@ -1,0 +1,70 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-03-05",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-POWERINDIA-L1-2026",
+      "ticker": "POWERINDIA",
+      "exchange": "NSE",
+      "isin": "INE07Y701011",
+      "catalyst_type": "GOVT_TENDER_AWARD",
+      "forcing_date": "2026-03-05",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "PGCIL HVDC Terminal Silent L1 Declaration",
+      "source_dataset_id": "cppp_gem_bid_sheets",
+      "source_url": "https://eprocure.gov.in/pgcil-hvdc",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "GOVT_TENDER_AWARD",
+        "tender_id": "TND-PGCIL-HVDC-01",
+        "issuing_authority": "POWER GRID CORPORATION OF INDIA",
+        "order_value_inr_cr": 1500.0,
+        "execution_months": 36,
+        "tender_stage": "BID_OPENED_L1",
+        "counterparty_tier": "CENTRAL_PSU_DEFENSE",
+        "contract_pricing_type": "WITH_PVC_ESCALATION",
+        "authority_key": "PGCIL",
+        "department_estimate_inr_cr": 1522.84,
+        "qualified_bidder_count": 3,
+        "trailing_annual_rev_cr": 5800.0,
+        "company_jv_share_pct": 100.0,
+        "is_jv_consortium": false
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-04-18",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-POWERINDIA-L1-2026",
+      "ticker": "POWERINDIA",
+      "exchange": "NSE",
+      "isin": "INE07Y701011",
+      "catalyst_type": "GOVT_TENDER_AWARD",
+      "forcing_date": "2026-04-18",
+      "date_confidence": "CONFIRMED_EXCHANGE",
+      "title": "PGCIL HVDC Terminal LoA Issued",
+      "source_dataset_id": "exchange_announcements",
+      "source_url": "https://www.bseindia.com/pgcil-hvdc-loa",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "GOVT_TENDER_AWARD",
+        "tender_id": "TND-PGCIL-HVDC-01",
+        "issuing_authority": "POWER GRID CORPORATION OF INDIA",
+        "order_value_inr_cr": 1500.0,
+        "execution_months": 36,
+        "tender_stage": "LOA_AWARDED",
+        "counterparty_tier": "CENTRAL_PSU_DEFENSE",
+        "contract_pricing_type": "WITH_PVC_ESCALATION",
+        "authority_key": "PGCIL",
+        "department_estimate_inr_cr": 1522.84,
+        "qualified_bidder_count": 3,
+        "trailing_annual_rev_cr": 5800.0,
+        "company_jv_share_pct": 100.0,
+        "is_jv_consortium": false
+      }
+    }
+  }
+]

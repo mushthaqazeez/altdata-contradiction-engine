@@ -1,0 +1,16 @@
+schema_version: 1.0.0
+slug: tyre_bom_margin_squeeze_trap_2025_2026
+title: "CEATLTD \u2014 Rubber/Carbon-Black BOM Margin Squeeze Trap"
+ticker: CEATLTD
+benchmark_index: NIFTY 50
+hs_codes:
+- '400122'
+- '280300'
+eval_dates:
+- '2026-04-11'
+- '2026-04-28'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: IEC-isolated 45d FIFO BOM CIF spike offsets replacement tyre dispatch boom
+  across T-18 and T-1.

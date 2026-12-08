@@ -1,0 +1,66 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-07-15",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-LOCKIN-FIRSTCRY-2025",
+      "ticker": "FIRSTCRY",
+      "exchange": "NSE",
+      "isin": "INE02RE01045",
+      "catalyst_type": "SUPPLY_LOCKIN_EXPIRY",
+      "forcing_date": "2025-08-13",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "FIRSTCRY PE Lock-in Expiry (SVF Frogbell Cayman)",
+      "source_dataset_id": "supply_lockin_calendar",
+      "source_url": "https://www.sebi.gov.in/filings/firstcry",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "SUPPLY_LOCKIN_EXPIRY",
+        "subtype": "PE_LOCKIN",
+        "shares_unlocked_pct_float": 28.0,
+        "lockin_stage": "PRE_EXPIRY_OVERHANG",
+        "seller_archetype": "PE_VC_END_OF_LIFE",
+        "flow_direction": "SUPPLY_OVERHANG",
+        "holder_name": "SVF FROGBELL CAYMAN LTD",
+        "fund_vintage_years": 8.5,
+        "estimated_moic": 4.2,
+        "estimated_flow_inr_cr": 2800.0,
+        "pct_total_equity": 10.8,
+        "index_family": null
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-08-19",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-LOCKIN-FIRSTCRY-2025",
+      "ticker": "FIRSTCRY",
+      "exchange": "NSE",
+      "isin": "INE02RE01045",
+      "catalyst_type": "SUPPLY_LOCKIN_EXPIRY",
+      "forcing_date": "2025-08-13",
+      "date_confidence": "CONFIRMED_EXCHANGE",
+      "title": "FIRSTCRY PE Block Clearance Event (SVF Frogbell absorbed by DII/FII)",
+      "source_dataset_id": "nse_bulk_block_deals",
+      "source_url": "https://nsearchives.nseindia.com/content/equities/block.csv",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "SUPPLY_LOCKIN_EXPIRY",
+        "subtype": "PE_LOCKIN",
+        "shares_unlocked_pct_float": 28.0,
+        "lockin_stage": "BLOCK_ABSORPTION_ACTIVE",
+        "seller_archetype": "PE_VC_END_OF_LIFE",
+        "flow_direction": "SUPPLY_OVERHANG",
+        "holder_name": "SVF FROGBELL CAYMAN LTD",
+        "fund_vintage_years": 8.5,
+        "estimated_moic": 4.2,
+        "estimated_flow_inr_cr": 2800.0,
+        "pct_total_equity": 10.8,
+        "index_family": null
+      }
+    }
+  }
+]

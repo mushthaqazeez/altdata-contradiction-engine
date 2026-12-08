@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "l1_l2_curse_spread_pct": 8.0,
+  "disciplined_l1_l2_max_pct": 3.5,
+  "estimate_undercut_alb_pct": 12.0,
+  "disciplined_estimate_undercut_max_pct": 5.0,
+  "crowded_bidder_count_threshold": 6,
+  "niche_bidder_count_max": 4,
+  "high_stress_receivable_days": 150.0,
+  "counterparty_trap_min_undercut_pct": 8.0,
+  "min_order_materiality_trap_pct": 10.0,
+  "min_order_materiality_long_pct": 15.0,
+  "jv_inflation_share_threshold_pct": 60.0,
+  "fixed_price_erosion_multiplier": 1.25,
+  "pvc_erosion_multiplier": 0.70,
+  "priced_in_alpha_pct": 7.0,
+  "coiled_spring_max_alpha_pct": 2.5,
+  "coiled_spring_min_dar_z": 1.5,
+  "coiled_spring_score_boost": 10.0
+}

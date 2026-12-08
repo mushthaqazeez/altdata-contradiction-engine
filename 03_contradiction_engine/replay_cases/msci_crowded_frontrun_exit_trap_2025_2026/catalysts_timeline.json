@@ -1,0 +1,66 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-02-12",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-REBAL-BSE-MSCI-2026",
+      "ticker": "BSE",
+      "exchange": "NSE",
+      "isin": "INE118H01025",
+      "catalyst_type": "SUPPLY_LOCKIN_EXPIRY",
+      "forcing_date": "2026-03-02",
+      "date_confidence": "CONFIRMED_EXCHANGE",
+      "title": "BSE MSCI India Addition Effective Close",
+      "source_dataset_id": "index_rebalance_events",
+      "source_url": "https://www.msci.com/index-review/india-standard",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "SUPPLY_LOCKIN_EXPIRY",
+        "subtype": "INDEX_REBALANCE",
+        "shares_unlocked_pct_float": 1.0,
+        "lockin_stage": "INDEX_EFFECTIVE",
+        "seller_archetype": "PASSIVE_INDEX_FLOW",
+        "flow_direction": "PASSIVE_INFLOW",
+        "holder_name": null,
+        "fund_vintage_years": null,
+        "estimated_moic": null,
+        "estimated_flow_inr_cr": 1850.0,
+        "pct_total_equity": null,
+        "index_family": "MSCI_INDIA"
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-04-01",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-ANCHOR-BSE-DII-2026",
+      "ticker": "BSE",
+      "exchange": "NSE",
+      "isin": "INE118H01025",
+      "catalyst_type": "SUPPLY_LOCKIN_EXPIRY",
+      "forcing_date": "2026-04-10",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "BSE DII Anchor Tranche Expiry (Low Forcedness)",
+      "source_dataset_id": "supply_lockin_calendar",
+      "source_url": "https://www.sebi.gov.in/filings/bse-anchor",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "SUPPLY_LOCKIN_EXPIRY",
+        "subtype": "ANCHOR_LOCKIN",
+        "shares_unlocked_pct_float": 4.5,
+        "lockin_stage": "POST_EXPIRY_CLEARED",
+        "seller_archetype": "DII_ANCHOR_MF",
+        "flow_direction": "SUPPLY_OVERHANG",
+        "holder_name": "DII ANCHOR MUTUAL FUND TRANCHE",
+        "fund_vintage_years": 0.3,
+        "estimated_moic": 0.95,
+        "estimated_flow_inr_cr": 1200.0,
+        "pct_total_equity": 2.1,
+        "index_family": null
+      }
+    }
+  }
+]

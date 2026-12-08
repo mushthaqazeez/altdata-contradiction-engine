@@ -1,0 +1,74 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-03-10",
+    "expectation": {
+      "schema_version": "1.0.0",
+      "expectation_id": "EXP-PWR-1",
+      "catalyst_id": "CAT-POWERINDIA-L1-2026",
+      "ticker": "POWERINDIA",
+      "captured_at_utc": "2026-03-10T12:00:00Z",
+      "assumptions": [
+        {
+          "schema_version": "1.0.0",
+          "claim_id": "CLM-POWERINDIA-20260310",
+          "metric_name": "realization_lift_pct",
+          "market_expected_value": 12.0,
+          "unit": "pct",
+          "narrative_statement": "Calibrated historical consensus expectation.",
+          "direction_assumed": "NEUTRAL",
+          "verification_status": "VERIFIED_FILING",
+          "sources": [
+            "https://www.dgtr.gov.in/"
+          ]
+        }
+      ],
+      "positioning": {
+        "schema_version": "1.0.0",
+        "as_of_date": "2026-03-10",
+        "alpha_15d_pct": 1.1,
+        "dar_zscore": 2.15,
+        "already_priced_in": false,
+        "benchmark_index": "NIFTY 50",
+        "single_day_dar_zscore": null
+      },
+      "ready_for_contradiction_test": true
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-04-22",
+    "expectation": {
+      "schema_version": "1.0.0",
+      "expectation_id": "EXP-PWR-2",
+      "catalyst_id": "CAT-POWERINDIA-L1-2026",
+      "ticker": "POWERINDIA",
+      "captured_at_utc": "2026-04-22T12:00:00Z",
+      "assumptions": [
+        {
+          "schema_version": "1.0.0",
+          "claim_id": "CLM-POWERINDIA-20260422",
+          "metric_name": "realization_lift_pct",
+          "market_expected_value": 12.0,
+          "unit": "pct",
+          "narrative_statement": "Calibrated historical consensus expectation.",
+          "direction_assumed": "NEUTRAL",
+          "verification_status": "VERIFIED_FILING",
+          "sources": [
+            "https://www.dgtr.gov.in/"
+          ]
+        }
+      ],
+      "positioning": {
+        "schema_version": "1.0.0",
+        "as_of_date": "2026-04-22",
+        "alpha_15d_pct": 8.9,
+        "dar_zscore": 2.05,
+        "already_priced_in": true,
+        "benchmark_index": "NIFTY 50",
+        "single_day_dar_zscore": null
+      },
+      "ready_for_contradiction_test": true
+    }
+  }
+]

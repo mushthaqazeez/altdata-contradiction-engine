@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "evaluation_order": [
+    "HFT_PROP_DESK",
+    "DII_MF",
+    "FII_LONG_ONLY",
+    "PE_VC_FUND",
+    "PROMOTER"
+  ],
+  "archetype_patterns": {
+    "HFT_PROP_DESK": [
+      "\\bGRAVITON\\b",
+      "QE\\s+SECURITIES",
+      "NK\\s+SECURITIES",
+      "\\bCITADEL\\b",
+      "JUMP\\s+TRADING",
+      "\\bHRT\\b",
+      "HUDSON\\s+RIVER",
+      "TOWER\\s+RESEARCH",
+      "ALPHA\\s+ALTERNATIVES\\s+PROP",
+      "SETU\\s+SECURITIES",
+      "MILLENNIUM",
+      "QUADRATURE",
+      "\\bPROP\\s+DESK\\b"
+    ],
+    "DII_MF": [
+      "MUTUAL\\s+FUND",
+      "SBI\\s+MF",
+      "HDFC\\s+TRUSTEE",
+      "HDFC\\s+MF",
+      "ICICI\\s+PRUDENTIAL",
+      "NIPPON\\s+LIFE",
+      "KOTAK\\s+MAHINDRA\\s+MF",
+      "AXIS\\s+MUTUAL",
+      "MIRAE\\s+ASSET",
+      "QUANT\\s+MUTUAL",
+      "\\bPPFAS\\b",
+      "PARAG\\s+PARIKH",
+      "UTI\\s+MUTUAL",
+      "DSP\\s+MUTUAL",
+      "BANDHAN\\s+MUTUAL",
+      "MOTILAL\\s+OSWAL\\s+MUTUAL"
+    ],
+    "FII_LONG_ONLY": [
+      "GOVERNMENT\\s+OF\\s+SINGAPORE",
+      "\\bGIC\\b",
+      "NORGES\\s+BANK",
+      "CAPITAL\\s+GROUP",
+      "SMALLCAP\\s+WORLD\\s+FUND",
+      "\\bFIDELITY\\b",
+      "\\bBLACKROCK\\b",
+      "\\bVANGUARD\\b",
+      "GOLDMAN\\s+SACHS\\s+FUNDS",
+      "ABU\\s+DHABI\\s+INVESTMENT",
+      "MONETARY\\s+AUTHORITY\\s+OF\\s+SINGAPORE",
+      "\\bCPPIB\\b",
+      "CANADA\\s+PENSION",
+      "BAILLIE\\s+GIFFORD",
+      "T\\.?\\s*ROWE\\s+PRICE"
+    ],
+    "PE_VC_FUND": [
+      "\\bSOFTBANK\\b",
+      "\\bSVF\\b",
+      "PEAK\\s+XV",
+      "\\bSEQUOIA\\b",
+      "ELEVATION\\s+CAPITAL",
+      "\\bACCEL\\b",
+      "TIGER\\s+GLOBAL",
+      "CHRYS\\s*CAPITAL",
+      "WARBURG\\s+PINCUS",
+      "\\bTPG\\b",
+      "\\bKKR\\b",
+      "\\bCARLYLE\\b",
+      "GENERAL\\s+ATLANTIC",
+      "\\bPROSUS\\b",
+      "MIH\\s+INDIA",
+      "WESTBRIDGE",
+      "LIGHTSPEED",
+      "NEXUS\\s+VENTURE",
+      "STEADVIEW",
+      "\\bAPAX\\b",
+      "\\bBPEA\\b"
+    ],
+    "PROMOTER": [
+      "\\bPROMOTER\\b",
+      "\\bHOLDINGS\\b",
+      "\\bHOLDCO\\b",
+      "FAMILY\\s+TRUST",
+      "HYUNDAI\\s+MOTOR"
+    ]
+  }
+}

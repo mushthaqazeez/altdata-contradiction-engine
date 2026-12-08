@@ -1,0 +1,92 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-09-01",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-DEEPAK-CAPEX-2025",
+      "ticker": "DEEPAKNTR",
+      "exchange": "NSE",
+      "isin": "INE288B01029",
+      "catalyst_type": "CAPEX_COMMISSIONING",
+      "forcing_date": "2025-12-30",
+      "date_confidence": "ESTIMATED_WINDOW",
+      "title": "Dahej Polycarbonate & Nitric Acid Complex",
+      "source_dataset_id": "capex_project_mapping",
+      "source_url": "https://www.nseindia.com/deepak-capex",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "CAPEX_COMMISSIONING",
+        "project_name": "Dahej Polycarbonate & Nitric Acid Complex",
+        "capex_inr_cr": 2200.0,
+        "capacity_addition_pct": 35.0,
+        "plant_location": "Dahej, Gujarat",
+        "project_id": "PRJ-DEEPAK-PHENOL-01",
+        "capex_stage": "EC_APPLIED",
+        "plant_state": "GUJARAT",
+        "guided_cod": "2025-12-30",
+        "cto_issue_date": null,
+        "expected_asset_turn": 1.15,
+        "trailing_annual_rev_cr": 7800.0,
+        "cwip_to_gross_block_pct": 38.0,
+        "requires_ec_clearance": true,
+        "requires_imported_machinery": true,
+        "iec_codes": [
+          "3490005566"
+        ],
+        "capex_hs_codes": [
+          "84198990",
+          "84148011"
+        ],
+        "feedstock_hs_codes": [
+          "29022000"
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-02-15",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-DEEPAK-CAPEX-2025",
+      "ticker": "DEEPAKNTR",
+      "exchange": "NSE",
+      "isin": "INE288B01029",
+      "catalyst_type": "CAPEX_COMMISSIONING",
+      "forcing_date": "2026-02-15",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "Dahej Polycarbonate CTO & Capitalization Ramp",
+      "source_dataset_id": "spcb_cto_clearances",
+      "source_url": "https://ocmms.nic.in/deepak-cto",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "CAPEX_COMMISSIONING",
+        "project_name": "Dahej Polycarbonate & Nitric Acid Complex",
+        "capex_inr_cr": 2200.0,
+        "capacity_addition_pct": 35.0,
+        "plant_location": "Dahej, Gujarat",
+        "project_id": "PRJ-DEEPAK-PHENOL-01",
+        "capex_stage": "CTO_GRANTED",
+        "plant_state": "GUJARAT",
+        "guided_cod": "2025-12-30",
+        "cto_issue_date": "2026-02-15",
+        "expected_asset_turn": 1.15,
+        "trailing_annual_rev_cr": 7800.0,
+        "cwip_to_gross_block_pct": 38.0,
+        "requires_ec_clearance": true,
+        "requires_imported_machinery": true,
+        "iec_codes": [
+          "3490005566"
+        ],
+        "capex_hs_codes": [
+          "84198990",
+          "84148011"
+        ],
+        "feedstock_hs_codes": [
+          "29022000"
+        ]
+      }
+    }
+  }
+]

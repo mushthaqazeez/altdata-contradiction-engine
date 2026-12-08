@@ -1,0 +1,14 @@
+schema_version: 1.0.0
+slug: pvc_qco_add_2024_2026
+title: Suspension PVC QCO & ADD Front-Loading / Deferment Cycle (2024-2026)
+ticker: FINPIPE
+benchmark_index: NIFTY 50
+hs_codes:
+- '39041020'
+eval_dates:
+- '2024-12-10'
+- '2025-07-10'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: null

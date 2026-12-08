@@ -1,0 +1,15 @@
+schema_version: 1.0.0
+slug: chem_phantom_capex_slippage_2025_2026
+title: Deepak Nitrite Polycarbonate Capex Slippage & Depreciation Cliff (2025-2026)
+ticker: DEEPAKNTR
+benchmark_index: NIFTY 50
+hs_codes:
+- '84198990'
+- '29022000'
+eval_dates:
+- '2025-11-15'
+- '2026-04-15'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: null

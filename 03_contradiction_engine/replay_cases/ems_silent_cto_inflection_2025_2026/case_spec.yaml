@@ -1,0 +1,15 @@
+schema_version: 1.0.0
+slug: ems_silent_cto_inflection_2025_2026
+title: Kaynes Technology Sanand OSAT Silent CTO & SMT Machinery Ramp (2025-2026)
+ticker: KAYNES
+benchmark_index: NIFTY 50
+hs_codes:
+- '84864000'
+- '85340000'
+eval_dates:
+- '2026-04-20'
+- '2026-05-20'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: null

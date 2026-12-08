@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "slippage_trap_months_threshold": 3.0,
+  "machinery_surge_z_threshold": 1.5,
+  "machinery_missing_z_ceiling": 1.0,
+  "erection_lag_min_months": 3.0,
+  "erection_lag_max_months": 9.0,
+  "feedstock_ramp_z_threshold": 1.5,
+  "feedstock_weak_z_ceiling": 0.25,
+  "depreciation_cliff_cwip_pct": 25.0,
+  "min_revenue_materiality_pct": 12.0,
+  "min_capacity_addition_pct": 15.0,
+  "priced_in_alpha_pct": 7.0,
+  "coiled_spring_max_alpha_pct": 2.5,
+  "coiled_spring_min_dar_z": 1.5,
+  "coiled_spring_score_boost": 10.0,
+  "boe_publication_lag_days": 10
+}

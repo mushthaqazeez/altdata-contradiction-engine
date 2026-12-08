@@ -1,0 +1,73 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2024-12-04",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-BORO-ADD-2024",
+      "ticker": "BORORENEW",
+      "exchange": "NSE",
+      "isin": "INE666D01022",
+      "catalyst_type": "REGULATORY_QCO_ADD",
+      "forcing_date": "2024-12-04",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "China & Vietnam Solar Glass ADD Imposed",
+      "source_dataset_id": "dgtr_trade_remedies",
+      "source_url": "https://www.dgtr.gov.in/boro-2024",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "REGULATORY_QCO_ADD",
+        "authority": "DGTR",
+        "measure_type": "ANTI_DUMPING",
+        "hs_codes": [
+          "70071900"
+        ],
+        "enforcement_date": "2024-12-04",
+        "regulatory_stage": "CBIC_IMPOSED",
+        "measure_status": "ACTIVE",
+        "revenue_exposure_pct": 85.0,
+        "target_countries": [
+          "CHINA PR",
+          "VIETNAM"
+        ],
+        "company_role": "DOMESTIC_PRODUCER"
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-06-02",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-BORO-CVD-2026",
+      "ticker": "BORORENEW",
+      "exchange": "NSE",
+      "isin": "INE666D01022",
+      "catalyst_type": "REGULATORY_QCO_ADD",
+      "forcing_date": "2026-06-02",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "Malaysia 9.71% Solar Glass CVD Imposed",
+      "source_dataset_id": "dgtr_trade_remedies",
+      "source_url": "https://www.dgtr.gov.in/boro-cvd-2026",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "REGULATORY_QCO_ADD",
+        "authority": "DGTR",
+        "measure_type": "ANTI_DUMPING",
+        "hs_codes": [
+          "70071900"
+        ],
+        "enforcement_date": "2026-06-02",
+        "regulatory_stage": "CBIC_IMPOSED",
+        "measure_status": "ACTIVE",
+        "revenue_exposure_pct": 85.0,
+        "target_countries": [
+          "CHINA PR",
+          "VIETNAM",
+          "MALAYSIA"
+        ],
+        "company_role": "DOMESTIC_PRODUCER"
+      }
+    }
+  }
+]

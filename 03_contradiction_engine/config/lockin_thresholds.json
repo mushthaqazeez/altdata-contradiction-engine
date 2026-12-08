@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "hft_netting_ratio_min": 0.20,
+  "forcedness_trap_min": 70.0,
+  "forcedness_phantom_max": 30.0,
+  "supply_days_material_min": 1.5,
+  "supply_days_trap_min": 5.0,
+  "supply_days_snapback_min": 3.0,
+  "absorption_clean_min": 0.60,
+  "absorption_weak_max": 0.30,
+  "block_discount_clean_max_pct": 4.0,
+  "block_discount_distressed_min_pct": 7.5,
+  "panic_exhaustion_alpha_max_pct": -4.0,
+  "index_frontrun_dar_z_max": 0.5,
+  "priced_in_alpha_pct": 7.0,
+  "coiled_spring_max_alpha_pct": 2.5,
+  "coiled_spring_min_dar_z": 1.5,
+  "coiled_spring_score_boost": 10.0
+}

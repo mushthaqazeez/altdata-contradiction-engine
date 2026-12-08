@@ -1,0 +1,14 @@
+schema_version: 1.0.0
+slug: chem_absorption_sunset_2025_2026
+title: Specialty Chemical Foreign Duty Absorption & Anti-Absorption Duty (2025-2026)
+ticker: CLEAN
+benchmark_index: NIFTY 50
+hs_codes:
+- '29095090'
+eval_dates:
+- '2025-10-15'
+- '2026-04-15'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: null

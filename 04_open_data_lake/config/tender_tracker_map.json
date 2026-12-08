@@ -1,0 +1,98 @@
+[
+  {
+    "ticker": "KEC",
+    "bidder_aliases": ["KEC INTERNATIONAL LIMITED", "KEC INTERNATIONAL", "KEC-JV"],
+    "sector_niche": "POWER_TD",
+    "trailing_annual_rev_cr": 20500.0,
+    "historical_ebitda_margin_pct": 6.8,
+    "typical_receivable_days": 115.0
+  },
+  {
+    "ticker": "KPIL",
+    "bidder_aliases": ["KALPATARU PROJECTS INTERNATIONAL LIMITED", "KALPATARU POWER TRANSMISSION", "KPIL"],
+    "sector_niche": "POWER_TD",
+    "trailing_annual_rev_cr": 19800.0,
+    "historical_ebitda_margin_pct": 8.4,
+    "typical_receivable_days": 120.0
+  },
+  {
+    "ticker": "CGPOWER",
+    "bidder_aliases": ["CG POWER AND INDUSTRIAL SOLUTIONS LIMITED", "CG POWER", "CROMPTON GREAVES POWER"],
+    "sector_niche": "POWER_TD",
+    "trailing_annual_rev_cr": 8500.0,
+    "historical_ebitda_margin_pct": 14.5,
+    "typical_receivable_days": 68.0
+  },
+  {
+    "ticker": "POWERINDIA",
+    "bidder_aliases": ["HITACHI ENERGY INDIA LIMITED", "HITACHI ENERGY INDIA", "ABB POWER PRODUCTS"],
+    "sector_niche": "POWER_TD",
+    "trailing_annual_rev_cr": 5800.0,
+    "historical_ebitda_margin_pct": 8.2,
+    "typical_receivable_days": 85.0
+  },
+  {
+    "ticker": "RVNL",
+    "bidder_aliases": ["RAIL VIKAS NIGAM LIMITED", "RVNL", "RVNL-KRDCL JV"],
+    "sector_niche": "RAILWAYS_SIGNALING",
+    "trailing_annual_rev_cr": 21800.0,
+    "historical_ebitda_margin_pct": 6.2,
+    "typical_receivable_days": 95.0
+  },
+  {
+    "ticker": "IRCON",
+    "bidder_aliases": ["IRCON INTERNATIONAL LIMITED", "IRCON INTERNATIONAL", "IRCON"],
+    "sector_niche": "RAILWAYS_SIGNALING",
+    "trailing_annual_rev_cr": 12200.0,
+    "historical_ebitda_margin_pct": 7.5,
+    "typical_receivable_days": 90.0
+  },
+  {
+    "ticker": "KERNEX",
+    "bidder_aliases": ["KERNEX MICROSYSTEMS (INDIA) LIMITED", "KERNEX MICROSYSTEMS", "KERNEX-VRRC CONSORTIUM"],
+    "sector_niche": "RAILWAYS_SIGNALING",
+    "trailing_annual_rev_cr": 160.0,
+    "historical_ebitda_margin_pct": 16.0,
+    "typical_receivable_days": 105.0
+  },
+  {
+    "ticker": "WABAG",
+    "bidder_aliases": ["VA TECH WABAG LIMITED", "VA TECH WABAG", "WABAG"],
+    "sector_niche": "WATER_CIVIL_EPC",
+    "trailing_annual_rev_cr": 2950.0,
+    "historical_ebitda_margin_pct": 13.0,
+    "typical_receivable_days": 140.0
+  },
+  {
+    "ticker": "NCC",
+    "bidder_aliases": ["NCC LIMITED", "NCC LTD", "NAGARJUNA CONSTRUCTION"],
+    "sector_niche": "WATER_CIVIL_EPC",
+    "trailing_annual_rev_cr": 20800.0,
+    "historical_ebitda_margin_pct": 8.8,
+    "typical_receivable_days": 135.0
+  },
+  {
+    "ticker": "PNCINFRA",
+    "bidder_aliases": ["PNC INFRATECH LIMITED", "PNC INFRATECH", "PNC-SPML JV"],
+    "sector_niche": "WATER_CIVIL_EPC",
+    "trailing_annual_rev_cr": 7600.0,
+    "historical_ebitda_margin_pct": 13.5,
+    "typical_receivable_days": 110.0
+  },
+  {
+    "ticker": "BEL",
+    "bidder_aliases": ["BHARAT ELECTRONICS LIMITED", "BHARAT ELECTRONICS", "BEL"],
+    "sector_niche": "DEFENSE_ELECTRONICS",
+    "trailing_annual_rev_cr": 20500.0,
+    "historical_ebitda_margin_pct": 24.5,
+    "typical_receivable_days": 78.0
+  },
+  {
+    "ticker": "DATAPATTNS",
+    "bidder_aliases": ["DATA PATTERNS (INDIA) LIMITED", "DATA PATTERNS", "DATAPATTNS"],
+    "sector_niche": "DEFENSE_ELECTRONICS",
+    "trailing_annual_rev_cr": 580.0,
+    "historical_ebitda_margin_pct": 39.0,
+    "typical_receivable_days": 130.0
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-11-26T12:00:00Z",
+  "datasets": {
+    "nse_bhavcopy_delivery": {
+      "schema_version": "1.0.0",
+      "dataset_id": "nse_bhavcopy_delivery",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "nse_bhavcopy_delivery.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 36,
+      "row_count": 228,
+      "sha256_checksum": "c6b21a97d54289117b010fff7dc6cadffef9e337854bda228252415d84d3f326"
+    },
+    "nse_index_eod": {
+      "schema_version": "1.0.0",
+      "dataset_id": "nse_index_eod",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "nse_index_eod.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 36,
+      "row_count": 228,
+      "sha256_checksum": "5b57ce48d96d7625948d04b358196ab83adf998abf0e709c232f7ee120567a05"
+    },
+    "customs_import_flows": {
+      "schema_version": "1.0.0",
+      "dataset_id": "customs_import_flows",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "customs_import_flows.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 72,
+      "row_count": 15,
+      "sha256_checksum": "c27beb899b31f2f090afb908724092530676ec7b94641dcb9311e8c31239339a"
+    },
+    "parivesh_ec_clearances": {
+      "schema_version": "1.0.0",
+      "dataset_id": "parivesh_ec_clearances",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "parivesh_ec_clearances.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 72,
+      "row_count": 2,
+      "sha256_checksum": "d6352e7d507d5a5dee5ed38c8965c90445a66beabbf805c9a7d472e225208c2d"
+    },
+    "spcb_cto_clearances": {
+      "schema_version": "1.0.0",
+      "dataset_id": "spcb_cto_clearances",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "spcb_cto_clearances.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 48,
+      "row_count": 1,
+      "sha256_checksum": "f08a9da0a73f21e74aaa7a7c4f5111941d7fa305eeba51b8a969cec38c6fced9"
+    }
+  }
+}

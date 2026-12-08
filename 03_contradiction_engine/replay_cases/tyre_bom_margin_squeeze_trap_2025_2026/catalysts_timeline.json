@@ -1,0 +1,74 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-03-25",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-EARN-CEATLTD-Q4FY26",
+      "ticker": "CEATLTD",
+      "exchange": "NSE",
+      "isin": "INE482A01020",
+      "catalyst_type": "EARNINGS_PRINT",
+      "forcing_date": "2026-04-29",
+      "date_confidence": "HISTORICAL_ANCHOR",
+      "title": "CEATLTD Q4FY26 Results (HISTORICAL_ANCHOR, STEALTH_ACCUMULATION)",
+      "source_dataset_id": "earnings_universe_specs",
+      "source_url": "https://www.nseindia.com/get-quotes/equity?symbol=CEATLTD",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "EARNINGS_PRINT",
+        "fiscal_quarter": "Q4FY26",
+        "is_annual_audit": true,
+        "earnings_window": "STEALTH_ACCUMULATION",
+        "base_dol": 2.1,
+        "revenue_weight": 0.88,
+        "base_pi": 1.848,
+        "fifo_lag_days": 45,
+        "tier1_weight": 0.45,
+        "iec_codes": [
+          "0388029910"
+        ],
+        "bom_weights": {
+          "400122": 0.65,
+          "280300": 0.35
+        }
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-04-18",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-EARN-CEATLTD-Q4FY26",
+      "ticker": "CEATLTD",
+      "exchange": "NSE",
+      "isin": "INE482A01020",
+      "catalyst_type": "EARNINGS_PRINT",
+      "forcing_date": "2026-04-29",
+      "date_confidence": "CONFIRMED_EXCHANGE",
+      "title": "CEATLTD Q4FY26 Results (CONFIRMED_EXCHANGE, BINARY_EVENT_HOLD)",
+      "source_dataset_id": "nse_board_meetings",
+      "source_url": "https://www.nseindia.com/api/corporate-board-meetings",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "EARNINGS_PRINT",
+        "fiscal_quarter": "Q4FY26",
+        "is_annual_audit": true,
+        "earnings_window": "BINARY_EVENT_HOLD",
+        "base_dol": 2.1,
+        "revenue_weight": 0.88,
+        "base_pi": 1.848,
+        "fifo_lag_days": 45,
+        "tier1_weight": 0.45,
+        "iec_codes": [
+          "0388029910"
+        ],
+        "bom_weights": {
+          "400122": 0.65,
+          "280300": 0.35
+        }
+      }
+    }
+  }
+]

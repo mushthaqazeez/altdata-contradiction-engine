@@ -1,0 +1,83 @@
+[
+  {
+    "authority_key": "PGCIL",
+    "authority_aliases": ["POWER GRID CORPORATION OF INDIA", "PGCIL", "POWERGRID"],
+    "counterparty_tier": "CENTRAL_PSU_DEFENSE",
+    "avg_receivable_days": 65.0,
+    "budget_payment_stress_score": 12.0,
+    "alb_apsd_trigger_discount_pct": 12.0,
+    "active_dispute_flag": false
+  },
+  {
+    "authority_key": "NTPC",
+    "authority_aliases": ["NTPC LIMITED", "NTPC", "NTPC GREEN ENERGY"],
+    "counterparty_tier": "CENTRAL_PSU_DEFENSE",
+    "avg_receivable_days": 70.0,
+    "budget_payment_stress_score": 15.0,
+    "alb_apsd_trigger_discount_pct": 12.0,
+    "active_dispute_flag": false
+  },
+  {
+    "authority_key": "INDIAN_RAILWAYS",
+    "authority_aliases": ["MINISTRY OF RAILWAYS", "INDIAN RAILWAYS", "NORTHERN RAILWAY", "WESTERN RAILWAY", "CORE PRAYAGRAJ", "IREPS"],
+    "counterparty_tier": "CENTRAL_PSU_DEFENSE",
+    "avg_receivable_days": 85.0,
+    "budget_payment_stress_score": 20.0,
+    "alb_apsd_trigger_discount_pct": 10.0,
+    "active_dispute_flag": false
+  },
+  {
+    "authority_key": "MOD_DEFENSE",
+    "authority_aliases": ["MINISTRY OF DEFENCE", "MOD", "DRDO", "INDIAN ARMY", "INDIAN NAVY", "HAL"],
+    "counterparty_tier": "CENTRAL_PSU_DEFENSE",
+    "avg_receivable_days": 75.0,
+    "budget_payment_stress_score": 10.0,
+    "alb_apsd_trigger_discount_pct": 15.0,
+    "active_dispute_flag": false
+  },
+  {
+    "authority_key": "NHAI",
+    "authority_aliases": ["NATIONAL HIGHWAYS AUTHORITY OF INDIA", "NHAI", "MORTH"],
+    "counterparty_tier": "CENTRAL_PSU_DEFENSE",
+    "avg_receivable_days": 95.0,
+    "budget_payment_stress_score": 25.0,
+    "alb_apsd_trigger_discount_pct": 10.0,
+    "active_dispute_flag": false
+  },
+  {
+    "authority_key": "JICA_ADB_FUNDED",
+    "authority_aliases": ["JICA", "ADB FUNDED", "WORLD BANK FUNDED", "CMWSSB JICA", "DMRC JICA"],
+    "counterparty_tier": "MULTILATERAL_FUNDED",
+    "avg_receivable_days": 80.0,
+    "budget_payment_stress_score": 18.0,
+    "alb_apsd_trigger_discount_pct": 12.0,
+    "active_dispute_flag": false
+  },
+  {
+    "authority_key": "STATE_WATER_JAL_JEEVAN",
+    "authority_aliases": ["SWSM", "JAL JEEVAN MISSION", "PHED", "STATE WATER AND SANITATION MISSION", "UP JAL NIGAM"],
+    "counterparty_tier": "STATE_DEPT_HIGH_STRESS",
+    "avg_receivable_days": 175.0,
+    "budget_payment_stress_score": 78.0,
+    "alb_apsd_trigger_discount_pct": 10.0,
+    "active_dispute_flag": true
+  },
+  {
+    "authority_key": "STATE_PWD_ROADS",
+    "authority_aliases": ["PWD", "STATE PUBLIC WORKS DEPARTMENT", "R&B DEPARTMENT", "MSRDC", "UPPWD"],
+    "counterparty_tier": "STATE_DEPT_HIGH_STRESS",
+    "avg_receivable_days": 165.0,
+    "budget_payment_stress_score": 72.0,
+    "alb_apsd_trigger_discount_pct": 10.0,
+    "active_dispute_flag": false
+  },
+  {
+    "authority_key": "MUNICIPAL_ULB_CORP",
+    "authority_aliases": ["MUNICIPAL CORPORATION", "ULB", "BMC", "BWSSB", "METROPOLITAN WATER"],
+    "counterparty_tier": "MUNICIPAL_ULB",
+    "avg_receivable_days": 160.0,
+    "budget_payment_stress_score": 68.0,
+    "alb_apsd_trigger_discount_pct": 10.0,
+    "active_dispute_flag": false
+  }
+]

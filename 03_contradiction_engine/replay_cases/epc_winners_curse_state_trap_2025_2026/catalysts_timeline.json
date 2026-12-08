@@ -1,0 +1,70 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2025-11-10",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-NCC-TENDER-2025",
+      "ticker": "NCC",
+      "exchange": "NSE",
+      "isin": "INE868B01028",
+      "catalyst_type": "GOVT_TENDER_AWARD",
+      "forcing_date": "2025-11-10",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "SWSM Jal Jeevan State Water EPC L1 Bid",
+      "source_dataset_id": "cppp_gem_bid_sheets",
+      "source_url": "https://eprocure.gov.in/ncc-swsm",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "GOVT_TENDER_AWARD",
+        "tender_id": "TND-SWSM-2025-01",
+        "issuing_authority": "STATE WATER AND SANITATION MISSION",
+        "order_value_inr_cr": 1100.0,
+        "execution_months": 30,
+        "tender_stage": "BID_OPENED_L1",
+        "counterparty_tier": "STATE_DEPT_HIGH_STRESS",
+        "contract_pricing_type": "FIXED_PRICE",
+        "authority_key": "STATE_WATER_JAL_JEEVAN",
+        "department_estimate_inr_cr": 1317.37,
+        "qualified_bidder_count": 9,
+        "trailing_annual_rev_cr": 4500.0,
+        "company_jv_share_pct": 45.0,
+        "is_jv_consortium": true
+      }
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "as_of_date": "2026-04-10",
+    "event": {
+      "schema_version": "1.0.0",
+      "catalyst_id": "CAT-NCC-TENDER-2025",
+      "ticker": "NCC",
+      "exchange": "NSE",
+      "isin": "INE868B01028",
+      "catalyst_type": "GOVT_TENDER_AWARD",
+      "forcing_date": "2026-04-10",
+      "date_confidence": "REGULATORY_GAZETTE",
+      "title": "SWSM Jal Jeevan Tender Cancelled / Retendered",
+      "source_dataset_id": "cppp_gem_bid_sheets",
+      "source_url": "https://eprocure.gov.in/ncc-swsm-cancel",
+      "payload": {
+        "schema_version": "1.0.0",
+        "catalyst_type": "GOVT_TENDER_AWARD",
+        "tender_id": "TND-SWSM-2025-01",
+        "issuing_authority": "STATE WATER AND SANITATION MISSION",
+        "order_value_inr_cr": 1100.0,
+        "execution_months": 30,
+        "tender_stage": "CANCELLED_RETENDER",
+        "counterparty_tier": "STATE_DEPT_HIGH_STRESS",
+        "contract_pricing_type": "FIXED_PRICE",
+        "authority_key": "STATE_WATER_JAL_JEEVAN",
+        "department_estimate_inr_cr": 1317.37,
+        "qualified_bidder_count": 9,
+        "trailing_annual_rev_cr": 4500.0,
+        "company_jv_share_pct": 45.0,
+        "is_jv_consortium": true
+      }
+    }
+  }
+]

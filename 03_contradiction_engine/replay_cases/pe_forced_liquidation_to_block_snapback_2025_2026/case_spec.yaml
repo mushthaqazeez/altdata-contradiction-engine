@@ -1,0 +1,15 @@
+schema_version: 1.0.0
+slug: pe_forced_liquidation_to_block_snapback_2025_2026
+title: "FIRSTCRY \u2014 PE End-of-Life Liquidation Trap to Clean Block Snapback"
+ticker: FIRSTCRY
+benchmark_index: NIFTY 50
+hs_codes:
+- '000000'
+eval_dates:
+- '2025-08-03'
+- '2025-08-21'
+dgcis_lag_days: 45
+boe_lag_days: 10
+data_provenance: CALIBRATED_OFFLINE_FIXTURE
+notes: SoftBank 8.5y PE lock-in liquidation overhang followed by 75% DII/FII clean
+  block absorption.

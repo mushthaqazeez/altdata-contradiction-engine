@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "altdata-contradiction-engine"
+version = "0.1.0"
+description = "4-Pillar Event-Driven Alt-Data & Market Contradiction Engine for Indian Equities (NSE/BSE)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "polars>=1.0",
+    "numpy>=1.26",
+    "httpx>=0.27",
+    "tzdata>=2024.1",
+    "beautifulsoup4>=4.12",
+    "PyYAML>=6.0",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools]
+packages = [
+    "contracts",
+    "catalyst_registry",
+    "catalyst_registry.ingestors",
+    "market_expectations",
+    "market_expectations.extractors",
+    "contradiction_engine",
+    "contradiction_engine.desk_brief",
+    "contradiction_engine.evaluators",
+    "contradiction_engine.journal",
+    "contradiction_engine.replay",
+    "open_data_lake",
+    "open_data_lake.updaters",
+]
+
+[tool.setuptools.package-dir]
+"contracts" = "00_contracts/contracts"
+"catalyst_registry" = "01_catalyst_registry/catalyst_registry"
+"market_expectations" = "02_market_expectations/market_expectations"
+"contradiction_engine" = "03_contradiction_engine/contradiction_engine"
+"open_data_lake" = "04_open_data_lake/open_data_lake"

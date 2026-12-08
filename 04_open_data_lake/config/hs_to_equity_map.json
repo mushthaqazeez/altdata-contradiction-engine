@@ -1,0 +1,137 @@
+[
+  {
+    "ticker": "BORORENEW",
+    "applicant_aliases": ["BOROSIL RENEWABLES LIMITED", "BOROSIL RENEWABLES LTD", "GUJARAT BOROSIL"],
+    "hs_codes": ["70071900", "70072900"],
+    "product_keywords": ["solar tempered glass", "textured toughened", "solar glass"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 85.0,
+    "target_countries": ["CHINA PR", "VIETNAM", "MALAYSIA"]
+  },
+  {
+    "ticker": "CLEAN",
+    "applicant_aliases": ["CLEAN SCIENCE AND TECHNOLOGY LIMITED", "CLEAN SCIENCE"],
+    "hs_codes": ["29095090", "29339990"],
+    "product_keywords": ["mehq", "bha", "hals", "guaiacol"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 42.0,
+    "target_countries": ["CHINA PR"]
+  },
+  {
+    "ticker": "SRF",
+    "applicant_aliases": ["SRF LIMITED", "SRF LTD"],
+    "hs_codes": ["29034100", "29034900", "39206220"],
+    "product_keywords": ["refrigerant", "r-134a", "hfc", "bopet film", "ptfe"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 38.0,
+    "target_countries": ["CHINA PR", "THAILAND"]
+  },
+  {
+    "ticker": "NAVINFLUOR",
+    "applicant_aliases": ["NAVIN FLUORINE INTERNATIONAL LIMITED", "NAVIN FLUORINE"],
+    "hs_codes": ["29034200", "28261990"],
+    "product_keywords": ["hydrofluoric", "fluoro", "r-22", "hfo"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 35.0,
+    "target_countries": ["CHINA PR"]
+  },
+  {
+    "ticker": "DEEPAKNTR",
+    "applicant_aliases": ["DEEPAK NITRITE LIMITED", "DEEPAK PHENOLICS LIMITED"],
+    "hs_codes": ["29071110", "29141100", "29042090"],
+    "product_keywords": ["phenol", "acetone", "isopropyl alcohol", "sodium nitrite"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 55.0,
+    "target_countries": ["CHINA PR", "SINGAPORE", "KOREA RP", "EUROPEAN UNION"]
+  },
+  {
+    "ticker": "AARTIIND",
+    "applicant_aliases": ["AARTI INDUSTRIES LIMITED", "AARTI INDUSTRIES"],
+    "hs_codes": ["29214290", "29049990"],
+    "product_keywords": ["nitrochlorobenzene", "aniline", "mono methyl aniline"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 30.0,
+    "target_countries": ["CHINA PR", "EUROPEAN UNION"]
+  },
+  {
+    "ticker": "FINPIPE",
+    "applicant_aliases": ["FINOLEX INDUSTRIES LIMITED", "FINOLEX INDUSTRIES"],
+    "hs_codes": ["39041090", "39042110"],
+    "product_keywords": ["suspension pvc", "pvc resin", "polyvinyl chloride"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 62.0,
+    "target_countries": ["CHINA PR", "USA", "JAPAN", "KOREA RP", "TAIWAN"]
+  },
+  {
+    "ticker": "CHEMPLASTS",
+    "applicant_aliases": ["CHEMPLAST SANMAR LIMITED", "CHEMPLAST SANMAR"],
+    "hs_codes": ["39041090", "39041000"],
+    "product_keywords": ["paste pvc", "suspension pvc", "pvc resin"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 70.0,
+    "target_countries": ["CHINA PR", "EUROPEAN UNION", "TAIWAN", "THAILAND"]
+  },
+  {
+    "ticker": "JINDALSTEL",
+    "applicant_aliases": ["JINDAL STEEL AND POWER LIMITED", "JINDAL STEEL LIMITED"],
+    "hs_codes": ["72083900", "72104900", "72254090"],
+    "product_keywords": ["hot rolled coil", "alloy steel", "steel plates", "structural steel"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 65.0,
+    "target_countries": ["CHINA PR", "VIETNAM", "JAPAN", "KOREA RP"]
+  },
+  {
+    "ticker": "TATASTEEL",
+    "applicant_aliases": ["TATA STEEL LIMITED", "TATA STEEL BSL"],
+    "hs_codes": ["72083900", "72091800", "72107000"],
+    "product_keywords": ["flat rolled", "hot rolled", "cold rolled", "galvanized steel"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 58.0,
+    "target_countries": ["CHINA PR", "VIETNAM", "KOREA RP"]
+  },
+  {
+    "ticker": "HINDALCO",
+    "applicant_aliases": ["HINDALCO INDUSTRIES LIMITED", "HINDALCO"],
+    "hs_codes": ["76061200", "76071190", "74081190"],
+    "product_keywords": ["aluminium foil", "aluminium flat rolled", "copper rod"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 45.0,
+    "target_countries": ["CHINA PR", "MALAYSIA", "THAILAND", "INDONESIA"]
+  },
+  {
+    "ticker": "DIXON",
+    "applicant_aliases": ["DIXON TECHNOLOGIES (INDIA) LIMITED", "DIXON TECHNOLOGIES"],
+    "hs_codes": ["85340000", "85299090"],
+    "product_keywords": ["printed circuit board", "bare pcb", "display module", "electronics"],
+    "company_role": "DOWNSTREAM_USER",
+    "revenue_exposure_pct": 28.0,
+    "target_countries": ["CHINA PR", "HONG KONG"]
+  },
+  {
+    "ticker": "SYRMA",
+    "applicant_aliases": ["SYRMA SGS TECHNOLOGY LIMITED", "SYRMA SGS"],
+    "hs_codes": ["85340000", "85423100"],
+    "product_keywords": ["printed circuit board", "pcba", "rfid"],
+    "company_role": "DOWNSTREAM_USER",
+    "revenue_exposure_pct": 32.0,
+    "target_countries": ["CHINA PR", "HONG KONG"]
+  },
+  {
+    "ticker": "HINDCOPPER",
+    "applicant_aliases": ["HINDUSTAN COPPER LIMITED", "HINDUSTAN COPPER"],
+    "hs_codes": ["74031100", "74081110"],
+    "product_keywords": ["copper cathode", "continuous cast copper wire rod", "refined copper"],
+    "company_role": "DOMESTIC_PRODUCER",
+    "revenue_exposure_pct": 90.0,
+    "target_countries": ["CHILE", "JAPAN", "UAE", "INDONESIA"]
+  },
+  {
+    "ticker": "ASTRAL",
+    "applicant_aliases": ["ASTRAL LIMITED", "ASTRAL POLY TECHNIK"],
+    "hs_codes": ["39041090", "39049090"],
+    "product_keywords": ["cpvc resin", "suspension pvc", "pvc resin"],
+    "company_role": "DOWNSTREAM_USER",
+    "revenue_exposure_pct": 48.0,
+    "target_countries": ["CHINA PR", "JAPAN", "KOREA RP"]
+  }
+]

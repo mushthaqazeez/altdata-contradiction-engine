@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-11-26T12:00:00Z",
+  "datasets": {
+    "nse_bhavcopy_delivery": {
+      "schema_version": "1.0.0",
+      "dataset_id": "nse_bhavcopy_delivery",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "nse_bhavcopy_delivery.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 36,
+      "row_count": 159,
+      "sha256_checksum": "b54cf4588dc7cd9c3531c2f3bccf5bbb861e10b8eed434c6834ff18d115dbff8"
+    },
+    "nse_index_eod": {
+      "schema_version": "1.0.0",
+      "dataset_id": "nse_index_eod",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "nse_index_eod.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 36,
+      "row_count": 159,
+      "sha256_checksum": "ad03841380e5defe672698e1130286e71ea135e2f435cb82bbbbfefd5b73cce4"
+    },
+    "customs_import_flows": {
+      "schema_version": "1.0.0",
+      "dataset_id": "customs_import_flows",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "customs_import_flows.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 72,
+      "row_count": 14,
+      "sha256_checksum": "7178c5f07120ec6127a704e3e3517956b9e5bbe4099048176e63b7da2e27d8e2"
+    },
+    "demand_pricing_telemetry": {
+      "schema_version": "1.0.0",
+      "dataset_id": "demand_pricing_telemetry",
+      "source_name": "CALIBRATED_FIXTURE",
+      "file_format": "parquet",
+      "relative_path": "demand_pricing_telemetry.parquet",
+      "last_updated_utc": "2026-11-26T12:00:00Z",
+      "freshness_ttl_hours": 48,
+      "row_count": 240,
+      "sha256_checksum": "007307b42239c6a69124e4c5d631f475f9ec4b2e2cdfa64280cde54c26690b0b"
+    }
+  }
+}

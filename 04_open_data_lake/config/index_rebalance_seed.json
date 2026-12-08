@@ -1,0 +1,52 @@
+[
+  {
+    "rebalance_id": "REB-MSCI-BSE-2026Q2",
+    "index_family": "MSCI_INDIA",
+    "ticker": "BSE",
+    "action_type": "ADDITION",
+    "announcement_date": "2026-02-12",
+    "effective_date": "2026-03-02",
+    "estimated_passive_flow_inr_cr": 1850.0,
+    "source_url": "https://www.msci.com/index-review/india-standard"
+  },
+  {
+    "rebalance_id": "REB-NIFTY-DIXON-2026Q1",
+    "index_family": "NIFTY_50",
+    "ticker": "DIXON",
+    "action_type": "ADDITION",
+    "announcement_date": "2026-02-20",
+    "effective_date": "2026-03-27",
+    "estimated_passive_flow_inr_cr": 2400.0,
+    "source_url": "https://www.niftyindices.com/press-release/nifty-rebalance"
+  },
+  {
+    "rebalance_id": "REB-FTSE-TRENT-2026Q1",
+    "index_family": "FTSE_ALL_WORLD",
+    "ticker": "TRENT",
+    "action_type": "WEIGHT_UP",
+    "announcement_date": "2026-02-22",
+    "effective_date": "2026-03-20",
+    "estimated_passive_flow_inr_cr": 1620.0,
+    "source_url": "https://www.ftserussell.com/products/indices/geisac"
+  },
+  {
+    "rebalance_id": "REB-NIFTYNXT-SWIGGY-2026Q1",
+    "index_family": "NIFTY_NEXT_50",
+    "ticker": "SWIGGY",
+    "action_type": "ADDITION",
+    "announcement_date": "2026-02-20",
+    "effective_date": "2026-03-27",
+    "estimated_passive_flow_inr_cr": 1150.0,
+    "source_url": "https://www.niftyindices.com/press-release/nifty-next-50"
+  },
+  {
+    "rebalance_id": "REB-MSCI-HYUNDAI-2026Q2",
+    "index_family": "MSCI_INDIA",
+    "ticker": "HYUNDAI",
+    "action_type": "ADDITION",
+    "announcement_date": "2026-05-14",
+    "effective_date": "2026-06-01",
+    "estimated_passive_flow_inr_cr": 2100.0,
+    "source_url": "https://www.msci.com/index-review/hyundai-india"
+  }
+]
